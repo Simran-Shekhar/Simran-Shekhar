@@ -70,11 +70,7 @@ I've also enjoyed building student communities, organizing cultural events and e
 
 ## 04 / A few things I live by
 
-> *If I don't know, I'll find out.*
->
-> *If I don't try, how will I know?*
->
-> *Help where you can. Be kind where you can't.*
+![If I don't know, I'll find out. If I don't try, how will I know? Help where you can. Be kind where you can't.](./myphilosophy.svg)
 
 ---
 
