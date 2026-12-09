@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="650" height="125" viewBox="0 0 650 125">
+
+  <rect width="650" height="125" rx="6" fill="#0D1117"/>
+
+  <line x1="12" y1="10" x2="12" y2="115"
+        stroke="#D8B58A" stroke-width="3"/>
+
+  <g fill="#D8B58A"
+     font-family="Arial, sans-serif"
+     font-size="19"
+     font-style="italic">
+
+    <text x="25" y="32">If I don't know, I'll find out.</text>
+
+    <text x="25" y="66">If I don't try, how will I know?</text>
+
+    <text x="25" y="100">Help where you can. Be kind where you can't.</text>
+
+  </g>
+</svg>
