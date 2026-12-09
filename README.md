@@ -1,6 +1,6 @@
 # Hey, I'm Simran!
 
-### Engineering is my discipline. Curiosity is my default.
+![Engineering is my discipline. Curiosity is my default.](./tagline.svg)
 
 My journey into technology hasn't exactly been a straight line.
 
@@ -14,12 +14,24 @@ Apparently, my curiosity doesn't respect departmental boundaries.
 
 ## 01 / Things I've had a hand in
 
-| Project or experience | What I worked on |
-| :--- | :--- |
-| VR Wheelchair Assessment | Dynamic pedestrian behavior and accessible virtual environments using Unity and C#. |
-| Medical Device R&D | Microcontroller programming, automation and engineering validation at Ferno-Washington. |
-| Backend Development | API integration, Python development and database validation at Park Place Technologies. |
-| Automotive Software | Software testing, debugging and system validation at Talascend. |
+### Making virtual spaces more accessible
+
+Developed dynamic pedestrian behavior for a VR-based wheelchair assessment system in collaboration with Sunshine Communities.
+
+*Unity · C# · Meta Quest 3*
+
+### Bringing software into the physical world
+
+Worked with microcontrollers, automation and medical device R&D at Ferno-Washington.
+
+*ESP32 · C++ · Python*
+
+### Working behind the interface
+
+Worked on backend development, API integration and database validation at Park Place Technologies, and automotive software testing at Talascend.
+
+*Python · SQL · APIs · Testing*
+
 
 ---
 
